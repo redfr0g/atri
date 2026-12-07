@@ -1,4 +1,4 @@
-from docxtpl import RichText
+from docform import RichText
 import markdown
 from html.parser import HTMLParser
 from html import escape, unescape

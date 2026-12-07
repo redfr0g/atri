@@ -3,7 +3,7 @@ from starlette.responses import FileResponse
 import bcrypt
 import base64
 import uuid
-from docxtpl import DocxTemplate, InlineImage, RichText
+from docform import DocxTemplate, InlineImage, RichText
 from docx.shared import Mm
 from generator import parseContext
 from enum import Enum
